@@ -1,6 +1,6 @@
 ---
 name: sigmaos-pixel.nvim-maintenance
-description: Maintain SigmaOS-pixel.nvim (sigmaos): Maintain SigmaOS-pixel.nvim implementation, tests, security, and SigmaOS fleet parity.
+description: "Maintain SigmaOS-pixel.nvim (sigmaos): Maintain SigmaOS-pixel.nvim implementation, tests, security, and SigmaOS fleet parity."
 ---
 
 # SigmaOS-pixel.nvim Maintenance & Parity Skill
