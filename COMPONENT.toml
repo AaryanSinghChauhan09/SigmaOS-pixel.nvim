@@ -1,5 +1,6 @@
 [component]
 name = "pixel.nvim"
+description = "> Forked from SigmaOS/pixel.nvim (MIT). See `SIGMAOS_FORK.md`"
 id = "sigmaos-pixel.nvim"
 kind = "component"
 license = "GPL-3.0-or-later"
