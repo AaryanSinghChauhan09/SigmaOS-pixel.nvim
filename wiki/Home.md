@@ -1,6 +1,6 @@
 # SigmaOS-pixel.nvim
 
-SigmaOS -pixel.nvim component.
+> Forked from SigmaOS/pixel.nvim (MIT). See `SIGMAOS_FORK.md`.
 
 ## Overview
 
