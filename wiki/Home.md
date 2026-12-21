@@ -2,7 +2,7 @@
 
 ## Overview
 
-`SigmaOS-pixel.nvim` is a SigmaOS component repository. It follows the fleet-wide
+`SigmaOS-pixel.nvim` — A dynamic Neovim colorscheme that adapts to your terminal's color palette, inspired by the bat command-line tool's approach to color them. It follows the fleet-wide
 engineering principles: single responsibility, fail-fast errors, secure
 defaults, AAA-tested code, and SigmaOS identity only.
 
