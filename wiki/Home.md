@@ -1,7 +1,5 @@
 # SigmaOS-pixel.nvim
 
-> Forked from SigmaOS/pixel.nvim (MIT). See `SIGMAOS_FORK.md`.
-
 ## Overview
 
 `SigmaOS-pixel.nvim` is a SigmaOS component repository. It follows the fleet-wide
