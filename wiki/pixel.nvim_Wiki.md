@@ -1,6 +1,6 @@
 # SigmaOS-pixel.nvim Component Wiki
 
-SigmaOS SigmaOS-pixel.nvim component
+A dynamic Neovim colorscheme that adapts to your terminal's color palette, inspired by the bat command-line tool's approach to color them
 
 ## Overview
 
