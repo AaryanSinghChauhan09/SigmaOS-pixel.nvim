@@ -7,11 +7,11 @@ state. Regenerate rather than hand-editing; per-repo truth lives in
 ## Current working status
 
 - **Component:** SigmaOS-pixel.nvim
-- **Description:** SigmaOS-pixel.nvim — Text Editors component for SigmaOS.
+- **Description:** A dynamic Neovim colorscheme that adapts to your terminal's color palette, inspired by the bat command-line tool's approach to color them
 - **Implementation:** 1 shell script(s), ~79 LOC
 - **Language:** shell · **Maturity:** implemented
 - **Tests:** no `tests/` dir · **CI workflows:** 1
-- **Last commit:** docs: refresh STATUS.md what's-next + skill maturity + generated snapshots (2026-12-21)
+- **Last commit:** docs: normalize fork attribution + refresh README/wiki identity (2026-12-21)
 - **Working tree:** 1 uncommitted change(s)
 
 ## Connection status
