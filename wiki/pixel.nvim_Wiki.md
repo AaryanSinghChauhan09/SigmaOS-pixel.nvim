@@ -6,7 +6,7 @@ A dynamic Neovim colorscheme that adapts to your terminal's color palette, inspi
 
 SigmaOS-pixel.nvim is a SigmaOS component. **Kind:** component · **Category:** sigmaos
 
-**Provides:** (none declared)
+**Provides:** `sigmaos-pixel-nvim`
 
 **Depends on:** (none)
 
