@@ -227,7 +227,7 @@ Contributions are welcome! Since this theme uses ANSI colors, focus on:
 
 ## License
 
-MIT License.
+GPL-3.0-or-later.
 
 ## Author
 
